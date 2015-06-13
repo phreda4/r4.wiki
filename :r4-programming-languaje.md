@@ -1,5 +1,3 @@
-# :r4 is a computer languaje inspired by ColorForth.
-
 :r4 es un lenguaje de propósito general, aunque proviene de la familia de lenguajes Forth cuya característica mas particular es utilizar poca memoria, por eso es ideal para sistemas embebidos y microcontroladores. Pero la idea tras el lenguaje :r4 es explorar la construccion de software de cualquier tipo y para esto se prefirio caracteristicas de facilidad de lectura del codigo y comodidad para la construccion del lenguaje.
 
 El desarrollo del lenguaje comenzo en la construccion de videojuegos, que utilizan una variedad de algoritmos muy amplia: graficos, simulacion, busqueda, tiempo real, etc.
